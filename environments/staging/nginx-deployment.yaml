@@ -1,0 +1,24 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: nginx-hello
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: nginx-hello
+  template:
+    metadata:
+      labels:
+        app: nginx-hello
+    spec:
+      containers:
+      - name: nginx
+        image: nginx:latest
+        ports:
+        - containerPort: 80
+        env:
+        - name: NGINX_HELLO
+          value: "Hello World"
+        command: ["/bin/sh", "-c"]
+        args: ["echo '<h1>Hello World</h1>' > /usr/share/nginx/html/index.html && nginx -g 'daemon off;'"]

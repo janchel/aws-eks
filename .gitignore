@@ -1,0 +1,17 @@
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+crash.log
+*.log
+*.tfvars
+test/terraform.tfvars
+environments/staging/terraform.tfvars
+environments/qa/terraform.tfvars
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+.kube/
