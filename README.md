@@ -1,4 +1,5 @@
 # aws-eks
+<<<<<<< HEAD
 
 ## Overview
 
@@ -83,3 +84,5 @@ kubectl delete -f nginx-deployment.yaml
 kubectl delete -f nginx-service.yaml
 
 ---
+=======
+>>>>>>> 195954efafe53fab5142e2f9bbea10d4b8f04439
